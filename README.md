@@ -1,8 +1,8 @@
-# Care Track
+# CareTrack
 **Smart Patient Monitoring & Task Management App**
 
 
-## project idea 
+## Project idea 
 It is a simple application that helps nursing and intensive care students to organize the tasks of patients and follow up their condition digitally and easily.
 
 The application is not a medical device, It is an educational organization and follow-up tool.
