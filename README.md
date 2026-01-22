@@ -54,6 +54,44 @@ The CareTrack application provides the following features:
 - Show the number of tasks  
 - Overview of each patient’s status  
 
+
+### How It Works
+- Add patients and tasks.
+- Track each patient’s status (Stable / Needs Attention / Critical).
+-	Dashboard view for all patients and tasks.
+-	Simple alerts to remind tasks.
+
+
+### Demo 
+**Demo Link:**
+https://caretrack-demo.web.app
+
+**How to try the demo:**
+1.	Open the link
+2.	Login with demo account
+3.	Add a patient
+4.	Create a task
+5.	View patient status
+
+⚠ This demo is for educational purposes only.
+
+
+### Use Case / Realistic Example
+
+A nursing student follows 3 patients, adds tasks, monitors their status, and sees all tasks quickly without scattered paper notes.
+
+
+### Why Students Need CareTrack
+- Organizes clinical training tasks.
+- Prevents lost notes.
+- Provides safe digital patient tracking experience.
+
+### Target Users
+- Nursing students and trainees.
+- Trainers and supervisors.
+- Anyone learning task management in an educational setting.
+
+
 ### Techniques Used 
 - Frontend: Flutter
 - Backend: Firebase
@@ -68,16 +106,10 @@ The CareTrack application provides the following features:
 - Logic: Student F
 - Documentation & Demo: Student G
 
-### Demo 
-**Demo Link:**
-https://caretrack-demo.web.app
 
-**How to try the demo:**
-1.	Open the link
-2.	Login with demo account
-3.	Add a patient
-4.	Create a task
-5.	View patient status
+### Disclaimer
+- For educational purposes only, **not a medical device.**
+- All patients and information are fictional.
 
-⚠ This demo is for educational purposes only.
+
 
