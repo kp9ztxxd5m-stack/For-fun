@@ -18,6 +18,16 @@ ___
 3. More than one patient is difficult to follow
 4. Forgetting follow-up times is possible
 
+### Solution
+
+The CareTrack application provides the following features:
+
+1. Registration of fake patients
+2. Adding tasks for each patient
+3. Case follow-up
+4. Simple alerts
+5. Quick view of information
+
 
 
 
