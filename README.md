@@ -28,7 +28,56 @@ The CareTrack application provides the following features:
 4. Simple alerts
 5. Quick view of information
 
+### Features
+**1. User Login**
+- User type (Student / Trainee)
+- Simple and easy registration
 
+**2. Add Patient**
+- Name  
+- Age  
+- Department  
+- General notes
 
+**3. Task List**
+- Medication administration  
+- Vital signs monitoring  
+- Case follow-up  
 
+**4. Patient Status**
+- Stable  
+- Needs Attention  
+- Critical (for educational purposes only)
+
+**5. Dashboard**
+- Display a list of all patients  
+- Show the number of tasks  
+- Overview of each patient’s status  
+
+### Techniques Used 
+- Frontend: Flutter
+- Backend: Firebase
+- Database: Firestore
+- Authentication: Firebase Auth
+- Hosting (Demo): Firebase Hosting / Web build
+
+### The Team 
+- Team Leader: Student A
+- Backend: Student B, Student C
+- Frontend: Student D, Student E
+- Logic: Student F
+- Documentation & Demo: Student G
+
+### Demo 
+**Demo Link:**
+https://caretrack-demo.web.app
+
+**How to try the demo:**
+1.	Open the link
+2.	Login with demo account
+3.	Add a patient
+4.	Create a task
+5.	View patient status
+
+⚠ This demo is for educational purposes only.
 
